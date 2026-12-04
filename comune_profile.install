@@ -9,7 +9,7 @@ use Drupal\user\Entity\User;
 use Drupal\shortcut\Entity\Shortcut;
 use Drupal\migrate\MigrateExecutable;
 use Drupal\migrate\MigrateMessage;
-use Drupal\migrate\MigrationInterface;
+use Drupal\migrate\Plugin\MigrationInterface;
 
 /**
  * Implements hook_requirements().
